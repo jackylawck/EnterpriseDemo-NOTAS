@@ -2,52 +2,45 @@
 <html lang="zh-HK" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-  <!-- 🏢 基礎 SEO 核心標籤：企業管治開源示範項目 -->
-  <title>EnterpriseDemo-NOTAS | 企業非營運時段考勤治理與審計系統 | Governance-as-Code Demo</title>
-  <meta name="description" content="EnterpriseDemo-NOTAS 展示如何以 Microsoft 365 原生生態，在零額外授權成本下構建非營運時段考勤審批、Entra ID 目錄級防呆與全鏈路數位審計引擎，全面對齊香港 PDPO 第486章、僱傭條例第57章及 ISO 27001 / 27701 / 9001 / 45001 治理規範。">
-  <meta name="keywords" content="EnterpriseDemo-NOTAS, Governance as Code, 考勤治理, 非營運時段上班, 內部審計, ISO 27001, ISO 27701, ISO 9001, ISO 45001, PDPO Cap 486, Power Automate, SharePoint Online, Zero-License, Privacy-by-Design">
+  <!-- SEO 核心與 Google Search Console 驗證 -->
+  <title>EnterpriseDemo-DailyStaffAppraisal：日薪員工績效評估前置自動化系統</title>
+  <meta name="description" content="EnterpriseDemo-DailyStaffAppraisal 是一套零額外授權的前線日薪員工績效評估前置採集與確定性自動定級系統示範。採用無授權邊緣採集前置層（Sidecar Pattern）銜接既有核心評估系統，對齊香港 PDPO 第 486 章及 ISO/IEC 27001/27701 治理規範。">
+  <meta name="keywords" content="EnterpriseDemo-DailyStaffAppraisal, 績效評估, 企業管治, PDPO Cap 486, ISO 27001, ISO 27701, Power Automate, SharePoint Online, Microsoft Forms, Zero-License, Governance as Code">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="JZ5UohX-CcP_fQV0_DI9VadkKY4ZoTTkUifL88-fIcY">
-  <link rel="canonical" href="https://jackylawck.github.io/EnterpriseDemo-NOTAS/">
+  <link rel="canonical" href="https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230078d4'/%3E%3Cpath d='M32 12L16 19v13c0 10.5 6.8 20.3 16 23 9.2-2.7 16-12.5 16-23V19L32 12z' fill='%23ffffff'/%3E%3Cpath d='M25 32l5 5 10-10' stroke='%23107c41' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
 
-  <!-- 👤 作者資訊 (隱藏於底層代碼作為 Portfolio 認證) -->
+  <!-- 作者認證 -->
   <meta name="author" content="羅子淇 (Jacky Law)">
   <meta property="article:author" content="羅子淇 (Jacky Law)">
 
-  <!-- 🌐 Open Graph / LinkedIn / Facebook 社交卡片 -->
+  <!-- Open Graph / 社交分享 -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://jackylawck.github.io/EnterpriseDemo-NOTAS/">
-  <meta property="og:title" content="EnterpriseDemo-NOTAS：企業非營運時段考勤治理架構展示">
-  <meta property="og:description" content="零額外授權成本、Entra ID 目錄級防呆、三級動態電子簽核與不可篡改 HKT 時間戳記。展示如何以 M365 原生生態落實 ISO 27001 / 45001 與私隱合規閉環。">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="EnterpriseDemo-NOTAS 考勤治理系統架構圖">
+  <meta property="og:url" content="https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/">
+  <meta property="og:title" content="EnterpriseDemo-DailyStaffAppraisal | 零授權前線績效評估前置系統">
+  <meta property="og:description" content="零額外授權成本、確定性規則防呆。展示如何以 M365 原生生態搭建無授權邊緣採集前置層，銜接既有核心人事評估系統。">
   <meta property="og:locale" content="zh_HK">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="Enterprise Governance Demo">
 
-  <!-- 🐦 Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="EnterpriseDemo-NOTAS | 企業非營運時段考勤治理系統">
-  <meta name="twitter:description" content="零額外授權多級考勤審批鏈，整合目錄異常攔截與 SharePoint JSON 視覺化審計看板，落實 ISO 27001 / 45001 高標準管治。">
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop">
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="EnterpriseDemo-DailyStaffAppraisal: 日薪員工績效評估前置系統">
+  <meta name="twitter:description" content="零授權前線手機免登入自評與監工加權定級工作流示範，對齊香港 PDPO 與 ISO 27001/27701 治理規範。">
 
-  <!-- 📱 PWA 與行動端原生適配 -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Demo-NOTAS">
-  <meta name="mobile-web-app-capable" content="yes">
+  <!-- 行動端與主題色 -->
   <meta name="theme-color" content="#070f1e">
-  <meta name="application-name" content="EnterpriseDemo-NOTAS">
+  <meta name="application-name" content="EnterpriseDemo-DailyStaffAppraisal">
 
-  <!-- 🛡️ 嚴格企業級資安防禦策略：零 unsafe-inline 之單行化 Content Security Policy (CSP) -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob:; script-src 'self'; style-src 'self'; img-src 'self' data: https://img.shields.io https://images.unsplash.com; font-src 'self' data:; connect-src 'self' blob:; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
-  <meta http-equiv="Permissions-Policy" content="accelerometer=(), gyroscope=(), microphone=(), camera=(), geolocation=(), payment=()">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- 硬核資安防禦：嚴格零外連、零 unsafe-inline、零 F12 Console 警告 -->
+  <!-- 註：frame-ancestors 與 Permissions-Policy 僅於 HTTP Response Header 生效，邊界說明見 SECURITY.md -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
 
-  <!-- 🏷️ Schema.org 結構化資料 (虛擬法人 + 真實作者 Person) -->
+  <!-- 結構化資料：Organization + Person + SoftwareApplication + Bilingual FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,308 +51,313 @@
         "name": "Enterprise Demo Framework",
         "alternateName": "Enterprise Demo",
         "url": "https://demo-enterprise.local/",
-        "description": "A generic enterprise demo showcasing M365 zero-license attendance governance, directory validation, and ISO compliance architecture."
+        "description": "A sanitized enterprise architecture demonstration showcasing low-code governance, compliance, and zero-trust ingress isolation."
       },
       {
         "@type": "Person",
-        "@id": "https://jackylawck.github.io/jackylawck/#author",
+        "@id": "https://github.com/jackylawck/#author",
         "name": "羅子淇 (Jacky Law)",
         "jobTitle": "System Architect & Corporate Governance Advisor",
-        "url": "https://jackylawck.github.io/jackylawck",
-        "sameAs": [
-          "https://github.com/jackylawck"
-        ]
+        "url": "https://github.com/jackylawck"
       },
       {
         "@type": "SoftwareApplication",
-        "@id": "https://jackylawck.github.io/EnterpriseDemo-NOTAS/#software",
-        "name": "EnterpriseDemo-NOTAS: 企業非營運時段考勤治理與審計系統",
-        "alternateName": "Non-Operating Time Attendance System (DEMO-ATT-GOV-2026-V1)",
+        "@id": "https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/#software",
+        "name": "EnterpriseDemo-DailyStaffAppraisal: Zero-License Frontline Appraisal Intake Engine",
+        "alternateName": "日薪員工績效評估前置自動化系統",
         "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Microsoft 365, Power Automate, SharePoint Online, Web Browser",
-        "author": {
-          "@id": "https://jackylawck.github.io/jackylawck/#author"
-        },
-        "publisher": {
-          "@id": "https://demo-enterprise.local/#organization"
-        },
-        "description": "企業級零額外授權非營運時段出勤審批與反虛報治理引擎展示，結合 Entra ID 目錄防呆、三級電子簽核與 SharePoint 審計帳本，符合 ISO 27001 / 27701 / 9001 / 45001 規範。"
+        "operatingSystem": "Microsoft 365, Web Browser",
+        "inLanguage": ["zh-HK", "en"],
+        "author": { "@id": "https://github.com/jackylawck/#author" },
+        "publisher": { "@id": "https://demo-enterprise.local/#organization" },
+        "description": "Zero-license Microsoft 365 pre-collection and deterministic scoring workflow bridging non-licensed frontline daily workers with an existing core appraisal system."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "為何在已有核心績效系統下仍需建立這套 M365 前置採集流程？ / Why build an M365 intake layer alongside an existing core appraisal system?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "前線日薪員工並未配置企業 M365 帳號且無法登入核心系統。透過邊車前置層（Sidecar Pattern），系統在不改動核心系統與零額外授權下，完成前線掃碼自評、監工實名評核與自動加權定級。 / Frontline daily workers lack corporate M365 logins. This Sidecar Pattern automates mobile self-appraisal, authenticated supervisor review, and weighted grading with zero extra licenses before HR reconciles records into the core system."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "系統如何防止「創造力及創新思維」出現無實證人情分？ / How does the workflow prevent unsubstantiated ratings on Criterion 3?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flow 2 內建確定性規則引擎（Final_SupQ03_Score），將監工填寫的具體事例去空格轉小寫後比對黑名單（如留空、無、沒有、冇、N/A、-、0）；命中則強制覆寫該題為 0 分。 / Flow 2 runs a deterministic rule engine that normalizes the supervisor's Q03 justification against a non-substantive blacklist (blank, 無, N/A, -, 0) and forces the Q03 score to 0 if matched."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "本系統是否受《歐盟人工智能法案》高風險 AI 規範約束？ / Does this workflow fall under the EU AI Act High-Risk AI scope?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不適用。系統完全基於確定性條件邏輯與監工實質人工評核，無任何機器學習或生成式 AI 推論；合規重心聚焦於香港《個人資料（私隱）條例》（第 486 章）、ISO/IEC 27001 及 ISO/IEC 27701。 / No. The workflow uses strictly deterministic arithmetic rules with human-in-the-loop supervisory sign-off and zero AI/ML inference. Governance aligns with Hong Kong PDPO (Cap. 486), ISO/IEC 27001, and ISO/IEC 27701."
+            }
+          }
+        ]
       }
     ]
   }
   </script>
 
-  <!-- 🎨 模組化樣式與腳本 -->
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
 </head>
 <body>
-
   <div class="container">
-    <div class="top-nav">
-      <button type="button" class="lang-toggle" id="langBtn">
-        <span class="tc">Switch to English</span>
-        <span class="en">切換至繁體中文</span>
-      </button>
-    </div>
+    <nav class="top-nav" aria-label="Language Switcher">
+      <button type="button" class="lang-toggle" id="langBtn" data-i18n="toggleLang">Switch to English</button>
+    </nav>
 
     <header>
-      <div class="corp-badge">
-        <span class="tc">企業數碼轉型與內控管治・開源架構展示</span>
-        <span class="en">Enterprise Digital Transformation & Governance • Open-Source Demo</span>
-      </div>
-      <h1>
-        <span class="tc">EnterpriseDemo-NOTAS：非營運時段考勤治理與審計系統</span>
-        <span class="en">EnterpriseDemo-NOTAS: Non-Operating Time Attendance Governance</span>
-      </h1>
-      <div class="subtitle">
-        <span class="tc">零額外授權成本、Entra ID 目錄防呆、三級動態電子簽核與不可篡改數位審計鏈（Demo-Form）</span>
-        <span class="en">Zero-License M365 Architecture, Entra ID Directory Validation & Multi-Tier Audit Engine (Demo-Form)</span>
-      </div>
+      <div class="corp-badge" data-i18n="corpBadge">企業管治數位轉型・開源示範專案</div>
+      <h1 data-i18n="heroTitle">EnterpriseDemo-DailyStaffAppraisal：日薪員工績效評估前置系統</h1>
+      <div class="subtitle" data-i18n="heroSubtitle">零授權前線日薪員工績效評估前置採集與自動定級工作流（Demo-Form）</div>
 
-      <div class="badge-bar">
-        <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS" target="_blank" rel="noopener">
-          <img src="https://img.shields.io/badge/System-EnterpriseDemo--NOTAS-0078D4.svg" alt="System EnterpriseDemo-NOTAS">
+      <!-- 純本地 CSS 徽章（徹底移除外部 img.shields.io 請求，達成真正零外連） -->
+      <div class="badge-bar" role="list" aria-label="System Governance Badges">
+        <a class="css-badge badge-blue" href="https://github.com/jackylawck/EnterpriseDemo-DailyStaffAppraisal" target="_blank" rel="noopener noreferrer" role="listitem">
+          <span class="badge-k">System</span>
+          <span class="badge-v" data-i18n="badgeSystem">EnterpriseDemo-DailyStaffAppraisal</span>
         </a>
-        <img src="https://img.shields.io/badge/Compliance-Internal%20Audit%20%7C%20PDPO-green.svg" alt="Internal Audit and PDPO">
-        <img src="https://img.shields.io/badge/Standard-ISO%2027001%20%7C%2027701-purple.svg" alt="ISO 27001 and 27701">
-        <img src="https://img.shields.io/badge/Management-ISO%209001%20%7C%2045001-orange.svg" alt="ISO 9001 and 45001">
-        <img src="https://img.shields.io/badge/Stack-Power%20Automate%20%7C%20SharePoint-008272.svg" alt="M365 Standard Connectors">
+        <span class="css-badge badge-green" role="listitem">
+          <span class="badge-k">Compliance</span>
+          <span class="badge-v" data-i18n="badgeCompliance">HK PDPO Cap. 486 | ISO 27001/27701</span>
+        </span>
+        <span class="css-badge badge-teal" role="listitem">
+          <span class="badge-k">AI Scope</span>
+          <span class="badge-v" data-i18n="badgeAi">Non-AI Deterministic</span>
+        </span>
+        <span class="css-badge badge-amber" role="listitem">
+          <span class="badge-k">Stack</span>
+          <span class="badge-v" data-i18n="badgeStack">Forms | Power Automate | SharePoint</span>
+        </span>
+        <span class="css-badge badge-purple" role="listitem">
+          <span class="badge-k">Network</span>
+          <span class="badge-v" data-i18n="badgeNetwork">Zero External Requests</span>
+        </span>
       </div>
 
       <div class="tagline-box">
-        <div class="tc">
-          <strong>「零額外授權成本、目錄級防呆與三級動態審批之考勤內控治理引擎」</strong><br>
-          完全基於 Microsoft 365 商業標準版連接器構建，以確定性規則引擎取代傳統紙本申報，實現 7 年可稽核電子留存、職安健風險預警與全流程自動化閉環。
-        </div>
-        <div class="en">
-          <strong>"Zero-License, Directory-Validated & Multi-Tier Attendance Governance Engine"</strong><br>
-          Built exclusively on Microsoft 365 Standard Connectors, replacing paper-based non-operating attendance forms with deterministic exception handling, 7-year audit retention, and OHS lone-working visibility.
-        </div>
+        <strong data-i18n="taglineTitle">「零額外授權成本、確定性規則防呆之既有核心評估系統前置採集引擎」</strong>
+        <p class="tagline-sub" data-i18n="taglineBody">無縫銜接非授權前線日薪工友與企業既有核心人事評估系統，貫徹資料最小化與可稽核治理閉環。</p>
       </div>
     </header>
 
     <main>
-      <!-- 專案摘要與合規定位 -->
+      <!-- 1. 專案摘要與架構定位 -->
       <section class="card">
-        <h2>
-          <span class="tc">📌 專案摘要與治理定位</span>
-          <span class="en">📌 Executive Summary & Governance Positioning</span>
-        </h2>
-        <p class="tc"><strong>本儲存庫為一項企業管治開源示範專案，展示如何運用 Microsoft 365 原生低代碼生態與「治理即代碼」（Governance-as-Code）理念，構建零額外授權的考勤與防虛報內控系統。</strong></p>
-        <p class="en"><strong>This repository is an Enterprise Demo demonstrating how to implement Governance-as-Code using native Microsoft 365 standard connectors to build a zero-license attendance and anti-fraud internal control engine.</strong></p>
-
-        <p class="tc"><strong>EnterpriseDemo-NOTAS</strong> 將傳統易遺失、難以追溯的紙本「非營運時段上班記錄表 (Demo-Form)」全面數位化。系統整合 <strong>Microsoft Forms 身分鎖定</strong>、<strong>Entra ID (<code>Get user profile V2</code>) 目錄防呆攔截</strong>、<strong>三級動態電子簽核（部門主管 ➔ 人力資源部 ➔ 高階營運主管）</strong>、<strong>HKT (UTC+8) 標準時區校正</strong>以及 <strong>SharePoint JSON 視覺化審計帳本</strong>，全面對齊 <strong>ISO/IEC 27001、27701、9001 及 ISO 45001</strong> 國際管理體系。</p>
-        <p class="en"><strong>EnterpriseDemo-NOTAS</strong> digitizes traditional paper-based "Non-Operating Time Attendance Records (Demo-Form)". It orchestrates <strong>Microsoft Forms identity binding</strong>, <strong>Entra ID (<code>Get user profile V2</code>) directory validation</strong>, <strong>3-tier dynamic Approvals (Line Manager ➔ HR ➔ Executive/COD)</strong>, <strong>HKT (UTC+8) timezone normalization</strong>, and a <strong>SharePoint JSON-formatted audit ledger</strong> aligned with <strong>ISO/IEC 27001, 27701, 9001, and ISO 45001</strong>.</p>
-
-        <p class="tc">本系統架構 100% 採用<strong>確定性條件式規則引擎（Deterministic Conditional Logic）</strong>，不含任何機器學習或自動化人事評分演算法，明確排除於《歐盟人工智能法案》（EU AI Act）及 ISO/IEC 42001 強制範圍之外；同時所有資料留存於企業本地租戶環境，不涉及跨境數據傳輸。</p>
-        <p class="en">Operating entirely on <strong>deterministic conditional logic</strong> without machine learning or algorithmic profiling, this architecture is explicitly scoped out of the EU AI Act and ISO/IEC 42001, while keeping all audit records within the corporate local tenant with zero cross-border data export.</p>
+        <h2 data-i18n="sec1Title">1. 專案摘要與架構定位</h2>
+        <p class="lead-text" data-i18n="sec1Lead">本儲存庫為一項企業管治示範專案，展示如何運用 Microsoft 365 標準組件與確定性「治理即代碼」（Governance-as-Code）搭建無授權邊緣採集前置層（Sidecar Pattern）。</p>
+        <p data-i18n="sec1P1">企業內部已建置運作穩定的既有核心績效評估系統（Core Appraisal System），但基於授權成本與資安隔離考量，並未開放前線日薪／工地員工帳號登入。本專案在完全不更動既有核心系統、亦不增加前線員工軟體授權的前提下，透過 Microsoft 365 標準連接器（Forms、Power Automate、SharePoint Online 及 Outlook）搭建自動化前置採集與加權定級層。</p>
+        <p data-i18n="sec1P2">在合規治理定性上，本系統完全基於確定性條件邏輯與獲授權監工的實質人工評核，不採用任何機器學習或生成式 AI 演算法，從架構源頭規避《歐盟人工智能法案》（EU AI Act）附件三高風險 AI 監管門檻，並全面對齊香港《個人資料（私隱）條例》（第 486 章）、ISO/IEC 27001 及 ISO/IEC 27701 控制基準。</p>
       </section>
 
-      <!-- 流程生命週期與治理閉環 -->
+      <!-- 2. 流程生命週期與雙問卷接力閉環 -->
       <section class="card">
-        <h2>
-          <span class="tc">🏛️ 流程生命週期與治理閉環</span>
-          <span class="en">🏛️ End-to-End Workflow Lifecycle & Governance Closure</span>
-        </h2>
+        <h2 data-i18n="sec2Title">2. 流程生命週期與雙問卷接力閉環</h2>
+        <p data-i18n="sec2Intro">為解決前線員工「無企業帳號登入」與傳統紙本評核「難以落實權重與防呆」的雙重痛點，系統透過雙問卷與雙自動化流程實現端到端閉環管理：</p>
+
         <div class="flow-grid">
           <div class="flow-node">
-            <div class="flow-step"><span class="tc">步驟 01 • 填報立案</span><span class="en">Step 01 • Submission</span></div>
-            <div class="flow-title"><span class="tc">Forms 身分鎖定建單</span><span class="en">Forms Identity Binding</span></div>
-            <p class="flow-desc"><span class="tc">強制組織登入驗證，轉換 HKT 時間戳，生成唯一單號 <code>OT-YYYYMMDD-ID</code> 寫入 SharePoint。</span><span class="en">Enforces org login, normalizes HKT timestamp, and creates SharePoint item <code>OT-YYYYMMDD-ID</code>.</span></p>
+            <div class="flow-step" data-i18n="s1Step">步驟 01 • 問卷 A</div>
+            <div class="flow-title" data-i18n="s1Title">手機掃碼免登入自評</div>
+            <p class="flow-desc" data-i18n="s1Desc">公開問卷（Anyone can respond），4 節分支自動區分一般工種與工頭題目。</p>
           </div>
           <div class="flow-node">
-            <div class="flow-step"><span class="tc">步驟 02 • 目錄防呆</span><span class="en">Step 02 • Directory Gate</span></div>
-            <div class="flow-title"><span class="tc">主管電郵核實與攔截</span><span class="en">Entra ID Scope Guard</span></div>
-            <p class="flow-desc"><span class="tc">向 Entra ID 驗證主管電郵；無效則觸發 <code>Scope</code> 異常攔截，自動駁回並發信終止流程。</span><span class="en">Validates manager email via Entra ID; invalid entries trigger <code>Scope</code> auto-rejection and termination.</span></p>
+            <div class="flow-step" data-i18n="s2Step">步驟 02 • 流程一</div>
+            <div class="flow-title" data-i18n="s2Title">模板分流與預填網址</div>
+            <p class="flow-desc" data-i18n="s2Desc">正規化員工編號，自動指派 W1/W2 範本，組裝 URI 編碼連結電郵通知監工。</p>
           </div>
           <div class="flow-node">
-            <div class="flow-step"><span class="tc">步驟 03 • 第 1 棒簽核</span><span class="en">Step 03 • Tier 1 Manager</span></div>
-            <div class="flow-title"><span class="tc">部門主管業務核實</span><span class="en">Department Supervision</span></div>
-            <p class="flow-desc"><span class="tc">派發 Approvals 卡片核實加班必要性；駁回即時結案，批准則推進至 <code>HR審核中</code>。</span><span class="en">Dispatches Approvals card to verify duty necessity; approval advances status to <code>HR Review</code>.</span></p>
+            <div class="flow-step" data-i18n="s3Step">步驟 03 • 問卷 B</div>
+            <div class="flow-title" data-i18n="s3Title">監工登入驗證評核</div>
+            <p class="flow-desc" data-i18n="s3Desc">限內部帳號登入（Only people in my org），自動帶出工友資料並要求填寫創新實證。</p>
           </div>
           <div class="flow-node">
-            <div class="flow-step"><span class="tc">步驟 04 • 第 2 棒簽核</span><span class="en">Step 04 • Tier 2 HR</span></div>
-            <div class="flow-title"><span class="tc">人力資源合規覆核</span><span class="en">HR Statutory Review</span></div>
-            <p class="flow-desc"><span class="tc">核對勞工條例工時上限與職安健單獨作業風險；批准則推進至 <code>COD審批中</code>。</span><span class="en">Reviews labor ordinance compliance and lone-working safety; approval advances to <code>COD Review</code>.</span></p>
+            <div class="flow-step" data-i18n="s4Step">步驟 04 • 流程二</div>
+            <div class="flow-title" data-i18n="s4Title">確定性防呆與自動定級</div>
+            <p class="flow-desc" data-i18n="s4Desc">第 3 題無具體事項自動覆寫為 0 分；SharePoint 即時計算加權總分與等級 A–E。</p>
           </div>
           <div class="flow-node active">
-            <div class="flow-step"><span class="tc">步驟 05 • 第 3 棒閉環</span><span class="en">Step 05 • Tier 3 Closure</span></div>
-            <div class="flow-title"><span class="tc">高層批核與歸檔通報</span><span class="en">Executive Sign-Off & Archive</span></div>
-            <p class="flow-desc"><span class="tc">最終核准回寫 <code>已批准歸檔</code>，發送正式結案公函予員工並 Cc 人資備查留存 7 年。</span><span class="en">Final sign-off updates status to <code>Approved & Archived</code>, dispatches official notice, and retains 7 years.</span></p>
+            <div class="flow-step" data-i18n="s5Step">步驟 05 • 核心系統閉環</div>
+            <div class="flow-title" data-i18n="s5Title">HR 核對取數錄入歸檔</div>
+            <p class="flow-desc" data-i18n="s5Desc">系統自動電郵通知 HR 及行政團隊核對計算結果，安全錄入既有核心評估系統。</p>
           </div>
         </div>
       </section>
 
-      <!-- 互動式三階段工作流模擬器 -->
-      <section class="card" id="simulatorSection">
-        <h2>
-          <span class="tc">🧪 互動式三階段工作流模擬器（1:1 還原 Power Automate 狀態機）</span>
-          <span class="en">🧪 Interactive 3-Stage Workflow Simulator (Power Automate State Machine Replica)</span>
-        </h2>
-        <p class="tc">在此體驗完整系統運作邏輯：包含 <strong>Entra ID 目錄防呆異常攔截（<code>Scope runAfter: Failed</code>）</strong>、<strong>三級串聯電子簽核狀態推進</strong>，以及 <strong>SharePoint Column Formatting JSON 動態視覺看板</strong>。</p>
-        <p class="en">Experience the end-to-end orchestration: test <strong>Entra ID directory validation & <code>Scope</code> exception catching</strong>, interactively execute <strong>3-tier sequential Approvals</strong>, and inspect the <strong>SharePoint Column Formatting JSON ledger</strong>.</p>
-
-        <div class="stepper" id="stepperBar">
-          <div class="step-pill current" data-step="1">
-            <span class="tc">① 第一階段：員工 Forms 申報</span>
-            <span class="en">① Stage 1: Employee Forms Input</span>
-          </div>
-          <div class="step-pill" data-step="2">
-            <span class="tc">② 第二階段：目錄驗證與三級審批</span>
-            <span class="en">② Stage 2: Directory & 3-Tier Approvals</span>
-          </div>
-          <div class="step-pill" data-step="3">
-            <span class="tc">③ 第三階段：SharePoint 看板與存證</span>
-            <span class="en">③ Stage 3: SharePoint Ledger & Receipt</span>
-          </div>
-        </div>
-
-        <div class="sim-shell" id="simAppRoot"></div>
-      </section>
-
-      <!-- 業務治理矩陣表格 -->
+      <!-- 3. 業務治理與權限隔離矩陣 -->
       <section class="card">
-        <h2>
-          <span class="tc">📋 業務治理與權限隔離矩陣</span>
-          <span class="en">📋 Governance & Control Isolation Matrix</span>
-        </h2>
+        <h2 data-i18n="sec3Title">3. 業務治理與權限隔離矩陣</h2>
         <div class="table-container">
           <table>
             <thead>
               <tr>
-                <th><span class="tc">階段</span><span class="en">Stage</span></th>
-                <th><span class="tc">責任角色</span><span class="en">Role</span></th>
-                <th><span class="tc">承載技術</span><span class="en">Technology Stack</span></th>
-                <th><span class="tc">處置動作與審計控制紀錄</span><span class="en">Action & Audit Control</span></th>
+                <th data-i18n="thStage">階段</th>
+                <th data-i18n="thRole">責任角色</th>
+                <th data-i18n="thPlatform">承載平台</th>
+                <th data-i18n="thControl">處置動作與內控審計機制</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong><span class="tc">一、填報立案</span><span class="en">1. Submission</span></strong></td>
-                <td><span class="role-badge"><span class="tc">申報員工</span><span class="en">Applicant</span></span></td>
-                <td>Microsoft Forms + SharePoint</td>
-                <td><span class="tc">強制組織帳號登入，展示 PICS 聲明，生成唯一單號（<code>OT-YYYYMMDD-ID</code>），初始狀態寫入 <code>主管審批中</code>。</span><span class="en">Enforces org login with PICS notice, generates unique ID (<code>OT-YYYYMMDD-ID</code>), sets status to <code>Manager Review</code>.</span></td>
+                <td><strong data-i18n="m1Stage">一、前線自評</strong></td>
+                <td><span class="role-badge" data-i18n="m1Role">日薪工友</span></td>
+                <td data-i18n="m1Platform">Microsoft Forms（問卷 A）</td>
+                <td data-i18n="m1Control">免登入掃碼填報基本資料與自評分數；僅具單向寫入權限（Write-Only），無法讀取後端清單。</td>
               </tr>
               <tr>
-                <td><strong><span class="tc">二、目錄防呆</span><span class="en">2. Directory Check</span></strong></td>
-                <td><span class="role-badge"><span class="tc">自動引擎</span><span class="en">Auto Engine</span></span></td>
-                <td>Office 365 Users (<code>Get user profile V2</code>)</td>
-                <td><span class="tc">向 Entra ID 核實主管電郵；若查詢失敗或逾時，經由 <code>Scope</code> 攔截自動標記 <code>已駁回</code> 並發信退回，防止工作流掛起。</span><span class="en">Verifies manager email in Entra ID; if failed/timed out, <code>Scope</code> catches exception, marks <code>Rejected</code>, and notifies applicant.</span></td>
+                <td><strong data-i18n="m2Stage">二、路由分流</strong></td>
+                <td><span class="role-badge" data-i18n="m2Role">自動化流程一</span></td>
+                <td data-i18n="m2Platform">Power Automate</td>
+                <td data-i18n="m2Control">執行 trim(toUpper()) 清洗編號，按職位自動判定 W1（100 分）或 W2（150 分），組裝 encodeUriComponent 預填連結。</td>
               </tr>
               <tr>
-                <td><strong><span class="tc">三、收件確認</span><span class="en">3. Acknowledgment</span></strong></td>
-                <td><span class="role-badge"><span class="tc">自動引擎</span><span class="en">Auto Engine</span></span></td>
-                <td>Office 365 Outlook</td>
-                <td><span class="tc">目錄驗證通過後即時發送收件回條，列明申報單號、HKT 提交時間與當前審批主管姓名，確保資訊透明。</span><span class="en">Dispatches confirmation receipt listing Case ID, HKT submission timestamp, and verified manager name.</span></td>
+                <td><strong data-i18n="m3Stage">三、主管評核</strong></td>
+                <td><span class="role-badge" data-i18n="m3Role">地盤監工</span></td>
+                <td data-i18n="m3Platform">Microsoft Forms（問卷 B）</td>
+                <td data-i18n="m3Control">強制企業 M365 帳號登入驗證，留存提交者身份與 UTC 時間戳記；第 3 題須填寫創新具體事例。</td>
               </tr>
               <tr>
-                <td><strong><span class="tc">四、第 1 棒主管審批</span><span class="en">4. Tier 1 Manager</span></strong></td>
-                <td><span class="role-badge"><span class="tc">部門主管</span><span class="en">Line Manager</span></span></td>
-                <td>M365 Approvals (Teams / Outlook)</td>
-                <td><span class="tc">派發互動式簽核卡片；駁回即寫入 <code>已駁回</code> 結案，批准則記錄主管意見與 HKT 時間戳，推進至 <code>HR審核中</code>。</span><span class="en">Sends actionable approval card; rejection closes case, approval logs comment & HKT timestamp and advances to <code>HR Review</code>.</span></td>
+                <td><strong data-i18n="m4Stage">四、防呆定級</strong></td>
+                <td><span class="role-badge" data-i18n="m4Role">流程二與資料庫</span></td>
+                <td data-i18n="m4Platform">Power Automate + Lists</td>
+                <td data-i18n="m4Control">自動檢核 Q03 實證黑名單，無實證強制計 0 分；4 個計算欄即時運算加權總分、百分比、5 分制平均分及等級 A–E。</td>
               </tr>
               <tr>
-                <td><strong><span class="tc">五、第 2 棒 HR 審核</span><span class="en">5. Tier 2 HR</span></strong></td>
-                <td><span class="role-badge"><span class="tc">人力資源部</span><span class="en">HR Compliance</span></span></td>
-                <td>M365 Approvals (Teams / Outlook)</td>
-                <td><span class="tc">進行勞工法規工時與補償合理性覆核；批准則獨立回寫 <code>HRAction</code> 與簽核時間，推進至 <code>COD審批中</code>。</span><span class="en">Performs labor ordinance & compensation review; approval logs independent <code>HRAction</code> & timestamp, advancing to <code>COD Review</code>.</span></td>
-              </tr>
-              <tr>
-                <td><strong><span class="tc">六、第 3 棒 COD 批核</span><span class="en">6. Tier 3 Executive</span></strong></td>
-                <td><span class="role-badge"><span class="tc">高階營運主管</span><span class="en">COD / Executive</span></span></td>
-                <td>M365 Approvals (Teams / Outlook)</td>
-                <td><span class="tc">營運最高層最終核准，系統回寫 <code>CODAction</code> 並將總狀態鎖定為 <code>已批准歸檔</code>，完成不可篡改電子存證。</span><span class="en">Executive final sign-off writes <code>CODAction</code> and locks status as <code>Approved & Archived</code> with immutable audit trail.</span></td>
-              </tr>
-              <tr>
-                <td><strong><span class="tc">七、閉環通報</span><span class="en">7. Audit Closure</span></strong></td>
-                <td><span class="role-badge"><span class="tc">系統閉環</span><span class="en">System Closure</span></span></td>
-                <td>Office 365 Outlook + SharePoint</td>
-                <td><span class="tc">發送全線核准正式結案公函予申請人，並自動 Cc 人力資源歸檔信箱備查，依留存標籤保存至少 7 年。</span><span class="en">Sends official approval notice to applicant with auto-Cc to HR archive mailbox; retained for 7 years under retention policy.</span></td>
+                <td><strong data-i18n="m5Stage">五、核心歸檔</strong></td>
+                <td><span class="role-badge" data-i18n="m5Role">HR 行政團隊</span></td>
+                <td data-i18n="m5Platform">Outlook + 既有核心系統</td>
+                <td data-i18n="m5Control">接收完成通知電郵後，於受控權限之 SharePoint 清單核對取數並錄入既有核心評估系統，定期清理暫存紀錄。</td>
               </tr>
             </tbody>
           </table>
         </div>
       </section>
 
-      <!-- 法律法規與 ISO 標準對齊 -->
+      <!-- 4. 互動式沙盒與「無實證即零分」防呆模擬器 -->
       <section class="card">
-        <h2>
-          <span class="tc">⚖️ 法律法規與 ISO 國際標準對齊</span>
-          <span class="en">⚖️ Regulatory Alignment & ISO Standards Mapping</span>
-        </h2>
-        <div class="callout">
-          <span class="tc"><strong>合規適用性裁決 (Statutory Notice)</strong>：本系統架構依循香港《個人資料（私隱）條例》(Cap. 486) 六大保障資料原則及《僱傭條例》(Cap. 57) 工時紀錄要求設計，並精準界定技術邊界與豁免範圍。</span>
-          <span class="en"><strong>Statutory Applicability Notice</strong>: Designed in alignment with HK PDPO (Cap. 486) Data Protection Principles and Employment Ordinance (Cap. 57) recordkeeping mandates, with explicit regulatory boundary declarations.</span>
+        <h2 data-i18n="sec4Title">4. 互動式加權計分與「無實證即零分」沙盒模擬器</h2>
+        <p data-i18n="sec4Intro">點擊下方 4 組 UAT 沙盒情境（支援網址參數 ?lang=en&case=t4 直接定位），或手動修改評分與第 3 題具體事項，即時驗證確定性規則引擎運算結果：</p>
+
+        <div class="sandbox-bar">
+          <span class="sandbox-label" data-i18n="sandboxLabel">快速載入 UAT 測試情境：</span>
+          <div class="sandbox-btns" id="sandboxBtns" role="group" aria-label="Sandbox Test Cases"></div>
         </div>
-        <div class="tech-list">
-          <div class="tech-item">
-            <h3>ISO/IEC 27001 & 27701 (<span class="tc">資安與私隱</span><span class="en">InfoSec & Privacy</span>)</h3>
-            <p><span class="tc">SharePoint 核心清單剔除全組織廣泛讀取權限，執行最小權限原則（RBAC）；每一級簽核均記錄 UPN 身分與不可篡改時間戳記。</span><span class="en">Core lists strip broad org read access to enforce RBAC least privilege; every approval tier logs UPN identity and immutable timestamps.</span></p>
+        <div class="case-desc" id="caseDesc"></div>
+
+        <div class="sim-toolbar">
+          <div class="sim-field">
+            <label for="tplSelect" data-i18n="lblTemplate">評估範本路由：</label>
+            <select id="tplSelect">
+              <option value="W1">W1 — 一般工種（10 題 / 滿分 100 分）</option>
+              <option value="W2">W2 — 工頭及助理工頭（15 題 / 滿分 150 分）</option>
+            </select>
           </div>
-          <div class="tech-item">
-            <h3>ISO 9001:2015 (<span class="tc">品質管理體系</span><span class="en">Quality Management</span>)</h3>
-            <p><span class="tc">落實條款 7.5 成文資訊管理，將易遺失、字跡不清之傳統紙本表單轉化為具備完整版本歷程與結構化 Schema 之數位資產。</span><span class="en">Fulfills Clause 7.5 Documented Information by converting paper forms into version-controlled, schema-validated digital assets.</span></p>
+          <div class="sim-field">
+            <label for="q03Input" data-i18n="lblQ03Proof">Q03「創造力及創新思維」具體事項（留空或填「無」測試零分規則）：</label>
+            <input type="text" id="q03Input" maxlength="120" autocomplete="off">
           </div>
-          <div class="tech-item">
-            <h3>ISO 45001:2018 (<span class="tc">職安健管理體系</span><span class="en">OH&S Management</span>)</h3>
-            <p><span class="tc">落實條款 6.1 & 8.1 運行策劃與危害辨識，事前掌握深夜、假日或惡劣天氣下之單獨作業（Lone Working）與超時工作健康風險。</span><span class="en">Supports Clauses 6.1 & 8.1 Hazard Identification by providing visibility over night-shift, holiday, and lone-working fatigue risks.</span></p>
+        </div>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="thNum">#</th>
+                <th data-i18n="thCriterion">能力評估指標</th>
+                <th data-i18n="thWeight">權重</th>
+                <th data-i18n="thRating">評分 (1–5)</th>
+                <th data-i18n="thWeighted">加權得分</th>
+              </tr>
+            </thead>
+            <tbody id="simBody"></tbody>
+          </table>
+        </div>
+
+        <div class="zero-banner is-hidden" id="zeroBanner" role="alert" data-i18n="zeroAlert">
+          觸發確定性防呆規則：監工未填寫有效創新具體事項（留空或命中「無 / 沒有 / 冇 / N/A / - / 0」黑名單），系統已自動將 Q03 得分強制覆寫為 0 分！
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <div class="kpi-label" data-i18n="kpiTotalLabel">加權總分</div>
+            <div class="kpi-value" id="kpiTotal">--</div>
           </div>
-          <div class="tech-item">
-            <h3><span class="tc">明確豁免範疇</span><span class="en">Explicit Exemptions</span> (Non-AI & Local)</h3>
-            <p><span class="tc">100% 確定性規則引擎，無機器學習模型，<strong>宣告排除 EU AI Act / ISO 42001</strong>；全數留存於本地租戶雲端，<strong>宣告排除跨境傳輸法規</strong>。</span><span class="en">100% deterministic rule engine with zero ML models, <strong>scoping out EU AI Act / ISO 42001</strong>; confined to local tenant, <strong>zero cross-border export</strong>.</span></p>
+          <div class="kpi-box">
+            <div class="kpi-label" data-i18n="kpiPctLabel">得分百分比</div>
+            <div class="kpi-value" id="kpiPct">--</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label" data-i18n="kpiAvgLabel">5 分制平均分</div>
+            <div class="kpi-value" id="kpiAvg">--</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label" data-i18n="kpiGradeLabel">自動定級</div>
+            <div class="kpi-value" id="kpiGrade">--</div>
           </div>
         </div>
       </section>
 
-      <!-- 技術亮點與治理代碼化資產 -->
+      <!-- 5. 技術亮點與儲存庫文件索引 -->
       <section class="card">
-        <h2>
-          <span class="tc">⚙️ 技術工程亮點與開源治理資產</span>
-          <span class="en">⚙️ Technical Engineering Highlights & Governance Artifacts</span>
-        </h2>
+        <h2 data-i18n="sec5Title">5. 技術亮點與合規工程實踐</h2>
         <div class="tech-list">
           <div class="tech-item">
-            <h3>1. <span class="tc">零額外授權架構</span><span class="en">Zero-License Architecture</span></h3>
-            <p><span class="tc">全流程僅調用 M365 商業標準版內建標準連接器（Forms、SharePoint、Users、Outlook、Approvals），零 Premium 授權支出。</span><span class="en">Uses solely M365 Standard Connectors (Forms, SharePoint, Users, Outlook, Approvals) with zero Premium licensing fees.</span></p>
+            <h3 data-i18n="t1Title">1. 零授權邊緣採集前置層</h3>
+            <p data-i18n="t1Desc">在不更動既有核心人事系統、亦不購買前線 M365 授權的前提下，透過標準連接器實現前線掃碼採集與自動定級。</p>
           </div>
           <div class="tech-item">
-            <h3>2. <span class="tc">目錄級異常攔截</span><span class="en">Scope Exception Handling</span></h3>
-            <p><span class="tc">配置 <code>Configure run after</code> 監聽 <code>Get user profile (V2)</code> 失敗與逾時狀態，3 秒內自動攔截無效電郵，杜絕流程掛起 30 天。</span><span class="en">Uses <code>Configure run after</code> on <code>Get user profile (V2)</code> failures/timeouts to auto-reject invalid emails in 3 seconds, preventing 30-day hangs.</span></p>
+            <h3 data-i18n="t2Title">2. 實證強制零分防呆引擎</h3>
+            <p data-i18n="t2Desc">透過 contains(createArray(...), trim(toLower(coalesce(...)))) 過濾無效敷衍字眼，杜絕無實證「人情分」。</p>
           </div>
           <div class="tech-item">
-            <h3>3. <span class="tc">獨立三級欄位冪等性</span><span class="en">Tiered Field Isolation</span></h3>
-            <p><span class="tc">資料庫拆解 <code>ManagerAction</code>、<code>HRAction</code> 與 <code>CODAction</code> 獨立欄位與簽核時間戳，確保多級意見互不覆寫。</span><span class="en">Separates <code>ManagerAction</code>, <code>HRAction</code>, and <code>CODAction</code> columns and timestamps so multi-tier audit trails never overwrite.</span></p>
+            <h3 data-i18n="t3Title">3. 雙軌動態模板與分支轉型</h3>
+            <p data-i18n="t3Desc">按職位自動路由 10 題（W1）或 15 題（W2）範本，並以 if(empty(...), 0, int(...)) 防止跳題空字串引發執行期報錯。</p>
           </div>
           <div class="tech-item">
-            <h3>4. <span class="tc">雲端時區標準化</span><span class="en">HKT Timezone Normalization</span></h3>
-            <p><span class="tc">透過 <code>convertTimeZone</code> 函數統一將雲端 UTC 轉為 UTC+8 香港標準時間，消除深夜出勤紀錄之 8 小時時差爭議。</span><span class="en">Normalizes cloud UTC to UTC+8 Hong Kong Time via <code>convertTimeZone</code> expressions, eliminating 8-hour shift audit discrepancies.</span></p>
+            <h3 data-i18n="t4Title">4. URI 編碼預填網址接力</h3>
+            <p data-i18n="t4Desc">利用 encodeUriComponent() 安全封裝中文姓名與職位參數，確保預填連結在桌面及手機版 Outlook 穩定開啟。</p>
+          </div>
+          <div class="tech-item">
+            <h3 data-i18n="t5Title">5. 確定性非 AI 治理邊界</h3>
+            <p data-i18n="t5Desc">刻意採用透明確定性算術規則與人工主管簽核，主動排除歐盟 AI 法案（EU AI Act）高風險 AI 系統合規負擔。</p>
+          </div>
+          <div class="tech-item">
+            <h3 data-i18n="t6Title">6. 零外連與零 DOM 注入防護</h3>
+            <p data-i18n="t6Desc">全站零第三方外連、零 unsafe-inline、零 innerHTML，並以 deepFreeze 凍結唯讀字典與 URL 白名單驗證，確保 F12 Console 零警告。</p>
           </div>
         </div>
 
         <div class="artifact-links">
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/README.md" target="_blank" rel="noopener"><span class="tc">中英文技術說明 (README)</span><span class="en">Documentation (README)</span></a>
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/docs/PICS_Demo-Form.md" target="_blank" rel="noopener"><span class="tc">雙語私隱收集聲明 (PICS)</span><span class="en">Bilingual PICS Statement</span></a>
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/docs/compliance-governance.md" target="_blank" rel="noopener"><span class="tc">合規審計與 ISO 映射矩陣</span><span class="en">Compliance & ISO Matrix</span></a>
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/flows/README.md" target="_blank" rel="noopener"><span class="tc">Power Automate 流程定義說明</span><span class="en">Workflow Architecture Doc</span></a>
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/flows/EnterpriseDemo-Attendance-Approval.json" target="_blank" rel="noopener"><span class="tc">自動化工作流邏輯 JSON</span><span class="en">Workflow Logic JSON</span></a>
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/schemas/sharepoint-list-schema.json" target="_blank" rel="noopener"><span class="tc">SharePoint 清單結構 Schema</span><span class="en">SharePoint List Schema</span></a>
-          <a href="https://github.com/jackylawck/EnterpriseDemo-NOTAS/blob/main/schemas/column-formatting.schema.json" target="_blank" rel="noopener"><span class="tc">動態狀態看板 JSON 樣式</span><span class="en">Column Formatting JSON</span></a>
+          <a href="docs/forms-design-and-branching.md" data-i18n="linkForms">問卷分支與權重矩陣</a>
+          <a href="docs/sharepoint-schema-and-formulas.md" data-i18n="linkSp">SharePoint 結構與公式</a>
+          <a href="docs/power-automate-expressions.md" data-i18n="linkPa">Power Automate 運算式</a>
+          <a href="docs/compliance-and-governance-assessment.md" data-i18n="linkCompliance">PDPO / ISO / 非 AI 評估</a>
+          <a href="docs/deployment-and-uat-checklist.md" data-i18n="linkUat">部署與 UAT 驗收清單</a>
+          <a href="flows/Flow1_WorkerToSupervisor.json" data-i18n="linkFlow1">流程一 JSON 定義</a>
+          <a href="flows/Flow2_SupervisorToAdmin.json" data-i18n="linkFlow2">流程二 JSON 定義</a>
+          <a href="schemas/daily_staff_appraisal_schema.json" data-i18n="linkSchema">JSON 數據結構規範</a>
+          <a href="SECURITY.md" data-i18n="linkSecurity">資安與脫敏政策</a>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>
-        <span class="tc">© 2026 Enterprise Architecture Demo | 系統架構展示設計：<a href="https://github.com/jackylawck" target="_blank" rel="noopener">羅子淇 (Jacky Law)</a></span>
-        <span class="en">© 2026 Enterprise Architecture Demo | Architected by <a href="https://github.com/jackylawck" target="_blank" rel="noopener">Jacky Law</a></span>
-      </p>
+      <p data-i18n="footerCopy">© 2026 Enterprise Demo Framework. 採 MIT License 授權發佈。</p>
       <p class="disclaimer">
-        <span class="tc"><strong>免責聲明：</strong>本專案為企業考勤內控與 Governance-as-Code 架構研究而設之通用示範（Enterprise Demo），文中所使用之姓名、職員編號、電郵端點及審批數據均為虛構佔位符。</span>
-        <span class="en"><strong>Disclaimer:</strong> This project is a generic enterprise demo created for attendance internal control and Governance-as-Code research. All employee names, staff IDs, email endpoints, and approval records shown are fictional placeholders.</span>
+        <strong data-i18n="footerDisclaimerLabel">免責聲明：</strong>
+        <span data-i18n="footerDisclaimerBody">本專案為企業管治與低代碼架構研究而設之通用示範（Enterprise Demo），文中所使用之數據、機構名稱、表單識別碼（GUID）及端點網址均為虛擬或脫敏佔位符。</span>
       </p>
     </footer>
   </div>
-
 </body>
 </html>
